@@ -1,0 +1,28 @@
+keybinds {
+    shared {
+        unbind "Ctrl n" "Ctrl p" "Ctrl b" "Ctrl h" "Ctrl t" "Ctrl s" "Ctrl o" "Ctrl g"
+        unbind "Alt n" "Alt Left" "Alt Right" "Alt Up" "Alt Down" "Alt h" "Alt j" "Alt k" "Alt l"
+        bind "Alt p" { SwitchToMode "RenamePane"; PaneNameInput 0; }
+        bind "Alt t" { SwitchToMode "RenameTab"; TabNameInput 0; }
+        bind "Super [" { FocusPreviousPane; }
+        bind "Super ]" { FocusNextPane; }
+        bind "Super d" { NewPane "right"; }
+        bind "Shift Super d" { NewPane "down"; }
+        bind "Super t" { NewTab; }
+        bind "Super w" { CloseFocus; }
+        bind "Super 1" { GoToTab 1; }
+        bind "Super 2" { GoToTab 2; }
+        bind "Super 3" { GoToTab 3; }
+        bind "Super 4" { GoToTab 4; }
+        bind "Super 5" { GoToTab 5; }
+        bind "Super 6" { GoToTab 6; }
+        bind "Super 7" { GoToTab 7; }
+        bind "Super 8" { GoToTab 8; }
+        bind "Super 9" { GoToTab 9; }
+	bind "Alt +" { Resize "Increase"; }
+	bind "Alt -" { Resize "Decrease"; }
+    }
+}
+
+theme "ao"
+show_startup_tips false
